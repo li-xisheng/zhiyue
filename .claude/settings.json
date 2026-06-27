@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./server/.env)",
+      "Read(./**/.env*)",
+      "Read(./**/secrets/**)",
+      "Bash(rm -rf*)",
+      "Bash(git push --force*)",
+      "Bash(*:prod*)"
+    ],
+    "allow": [
+      "Bash(npm run test:run*)",
+      "Bash(npm run build*)",
+      "Bash(npm run lint*)",
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git add*)"
+    ]
+  }
+}
